@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Score Prediction</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="card">
+
+            <h1>🎓 Student Score Prediction</h1>
+
+            <p class="subtitle">
+                Predict a student's exam score using Machine Learning.
+            </p>
+
+            <form action="/predict" method="POST">
+
+                <div class="input-group">
+                    <label>Study Hours</label>
+                    <input
+                        type="number"
+                        name="study_hours"
+                        step="0.1"
+                        min="0"
+                        max="24"
+                        placeholder="Enter study hours"
+                        required>
+                </div>
+
+                <div class="input-group">
+                    <label>Attendance (%)</label>
+                    <input
+                        type="number"
+                        name="attendance"
+                        min="0"
+                        max="100"
+                        placeholder="Enter attendance percentage"
+                        required>
+                </div>
+
+                <div class="input-group">
+                    <label>Previous Score</label>
+                    <input
+                        type="number"
+                        name="previous_score"
+                        min="0"
+                        max="100"
+                        placeholder="Enter previous exam score"
+                        required>
+                </div>
+
+                <div class="input-group">
+                    <label>Assignments Completed</label>
+                    <input
+                        type="number"
+                        name="assignments"
+                        min="0"
+                        max="10"
+                        placeholder="Enter assignments completed"
+                        required>
+                </div>
+
+                <div class="input-group">
+                    <label>Sleep Hours</label>
+                    <input
+                        type="number"
+                        name="sleep_hours"
+                        step="0.1"
+                        min="0"
+                        max="12"
+                        placeholder="Enter sleep hours"
+                        required>
+                </div>
+
+                <button type="submit">
+                    Predict Score
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
